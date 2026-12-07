@@ -46,7 +46,8 @@
   .nav .links { margin-left: auto; display: flex; align-items: center; gap: 8px 30px; }
   .nav .links a { color: var(--cream); font-size: 14px; letter-spacing: 0.1em; text-transform: uppercase; padding: 10px 2px; text-shadow: 0 1px 10px rgba(0,0,0,.7); }
   .nav .links a.tel { color: var(--gold); white-space: nowrap; }
-  .nav .links a.tel .cas { color: var(--cream); opacity: .85; margin-right: 8px; }
+  .nav .links a.cas-link { color: var(--cream); opacity: .85; margin-right: -22px; }
+  .nav .links a.cas-link:hover { opacity: 1; color: var(--gold-hi); }
   .menu .foot .cas { display: block; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: var(--cream); opacity: .8; margin-bottom: 4px; }
   .nav .links .btn { padding: 13px 24px; }
   .burger, .mob-only { display: none; }
@@ -100,6 +101,8 @@
   .trust .rule { width: 26px; height: 1px; background: var(--gold); }
   .trust .t { margin-top: 16px; font-family: var(--serif); font-size: 21px; line-height: 1.25; }
   .trust .b { margin-top: 8px; font-size: 14px; line-height: 1.55; color: rgba(244,241,232,.62); }
+  .trust a { display: block; }
+  .trust a:hover .t { color: var(--gold-hi); }
 
   /* ---------- two paths ---------- */
   .paths { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
@@ -244,7 +247,7 @@
         <a href="https://shop.pianoamerica.com/collections/used-acoustics">Used Acoustics</a>
         <a href="https://shop.pianoamerica.com/collections/kawai-digitals">New Digitals</a>
         <a href="#standard">The 88-Point Standard</a>
-        <a class="tel" href="tel:8003404660"><span class="cas">Call &amp; save</span>(800) 340-4660</a>
+        <a class="cas-link" href="./warranty.html#call-and-save"><span class="cas">Call &amp; save</span></a><a class="tel" href="tel:8003404660">(800) 340-4660</a>
         <a class="btn" href="https://shop.pianoamerica.com/collections/all">Browse Pianos</a>
       </div>
       <a class="icon tel mob-only" href="tel:8003404660" aria-label="Call Piano America at (800) 340-4660">
@@ -326,11 +329,11 @@
 <!-- ============ TRUST STRIP ============ -->
 <section class="trust">
   <div class="wrap">
+    <a class="reveal" href="./warranty.html#warranty"><div class="rule"></div><div class="t">Ten-year limited warranty</div><div class="b">Parts and labor the first year, parts for nine more — on every used acoustic.</div></a>
+    <a class="reveal" href="./warranty.html#tuning"><div class="rule"></div><div class="t">Free in-home tuning</div><div class="b">Six months after shipping, once the piano has settled into your room, a technician we hire tunes it at our cost.</div></a>
+    <a class="reveal" href="./warranty.html#money-back"><div class="rule"></div><div class="t">30-day money-back guarantee</div><div class="b">Thirty days from delivery to change your mind on any used acoustic.</div></a>
+    <a class="reveal" href="./warranty.html#call-and-save"><div class="rule"></div><div class="t">Call &amp; save</div><div class="b">Order a used upright by phone and save $200; a used grand, $400. (800) 340-4660.</div></a>
     <div class="reveal"><div class="rule"></div><div class="t">Every key on video</div><div class="b">All 88 keys and all three pedals, on the instrument you would actually receive.</div></div>
-    <div class="reveal"><div class="rule"></div><div class="t">Trade-up guarantee</div><div class="b">Your full purchase price as credit toward a larger piano.</div></div>
-    <div class="reveal"><div class="rule"></div><div class="t">Ten-year warranty</div><div class="b">Parts and labour. Not a limited warranty on selected components.</div></div>
-    <div class="reveal"><div class="rule"></div><div class="t">Free in-home tuning</div><div class="b">A technician visits once the piano has settled into your room.</div></div>
-    <div class="reveal"><div class="rule"></div><div class="t">Published prices</div><div class="b">Every price on the website. No quote requests, no negotiation.</div></div>
   </div>
 </section>
 
@@ -523,7 +526,7 @@
         <address>Piano America LLC<br>1315 Main Street<br>Wheeling, West Virginia 26003<br><a href="tel:8003404660">(800) 340-4660</a><br><a href="mailto:info@pianoamerica.com" style="color: rgba(244,241,232,.55)">info@pianoamerica.com</a></address>
       </div>
       <div class="col"><div class="head">Shop</div><a href="https://shop.pianoamerica.com/collections/used-acoustics">Used acoustics</a><a href="https://shop.pianoamerica.com/collections/kawai-digitals">New Kawai digitals</a><a href="https://shop.pianoamerica.com/collections/all?sort_by=created-descending">Recently added</a><a href="mailto:info@pianoamerica.com?subject=Selling%20my%20piano">Sell your piano</a></div>
-      <div class="col"><div class="head">How we work</div><a href="#standard">The 88-Point Standard</a><a href="#recordings">How we record</a><a href="mailto:info@pianoamerica.com?subject=Delivery%20and%20setup">Delivery and setup</a><a href="mailto:info@pianoamerica.com?subject=Warranty%20and%20trade-up">Warranty &amp; trade-up</a></div>
+      <div class="col"><div class="head">How we work</div><a href="#standard">The 88-Point Standard</a><a href="#recordings">How we record</a><a href="mailto:info@pianoamerica.com?subject=Delivery%20and%20setup">Delivery and setup</a><a href="./warranty.html">Warranty, tuning &amp; money-back</a><a href="./warranty.html#call-and-save">Call &amp; save</a></div>
     </div>
     <div class="legal">© 2026 Piano America LLC · Authorized Kawai dealer · Every recording on this site is of the actual instrument offered for sale.</div>
   </div>
@@ -536,6 +539,7 @@
     <a href="https://shop.pianoamerica.com/collections/used-acoustics">Used Acoustics</a>
     <a href="https://shop.pianoamerica.com/collections/kawai-digitals">New Digitals</a>
     <a href="#standard" data-close>The 88-Point Standard</a>
+    <a href="./warranty.html">Warranty &amp; Guarantees</a>
   </nav>
   <div class="foot"><span class="cas">Call &amp; save</span><a class="tel" href="tel:8003404660">(800) 340-4660</a><a class="btn" href="https://shop.pianoamerica.com/collections/all">Browse Pianos</a></div>
 </div>
